@@ -1,4 +1,4 @@
-# Source monitor report — 2026-12-01T06:29:41Z
+# Source monitor report — 2027-01-01T06:19:48Z
 
 _monitor v3.11 · schema mode off (whole-page fallback)_
 
@@ -6,25 +6,25 @@ _monitor v3.11 · schema mode off (whole-page fallback)_
 
 ## 🔶 CHANGED (5)
 - **UN treaty status**
-    - was `sha256:2ef128e0c91df0456b209e95b5a4fdb0740f33fdc2fb7ae757c556ed09eae0e1`
-    - now `sha256:07ab60e4eac37bb2a2a7d8c021189ef89eb9e9c1c9f38053a0271b89aedf6cc6`
-    - diff: `monitoring/snapshots/pages/un-treaty-status.change-20261201-062941.md`
+    - was `sha256:07ab60e4eac37bb2a2a7d8c021189ef89eb9e9c1c9f38053a0271b89aedf6cc6`
+    - now `sha256:df46613fea4e2ab70c42dc0e4b5a37f96957f0ead98c181bc520d1a32ec83577`
+    - diff: `monitoring/snapshots/pages/un-treaty-status.change-20270101-061948.md`
 - **UNOOSA treaties & principles index**
-    - was `sha256:98a405561de3ef83702586f7d1b2cfcb8ad253aa6fbd852650dd016453f7bb79`
-    - now `sha256:f518c1e025e341f3a3b2373b69cb0c8b1e511a2a0312a085279078416aec9873`
-    - diff: `monitoring/snapshots/pages/unoosa-treaties-principles-index.change-20261201-062941.md`
+    - was `sha256:f518c1e025e341f3a3b2373b69cb0c8b1e511a2a0312a085279078416aec9873`
+    - now `sha256:42a4e1c015943e2c055f09f8aeb04106aaa6ad3cb5ec3302e0f015837e3249ea`
+    - diff: `monitoring/snapshots/pages/unoosa-treaties-principles-index.change-20270101-061948.md`
 - **UNOOSA space law resolutions**
-    - was `sha256:d66c08977d0d391a8389e2caae3c29ee3b042101f61291961408260b4f0b4de7`
-    - now `sha256:ae1e1c26d82d841e498609d25a1988b53ca2d25ea98c1e464c2adb6a83434947`
-    - diff: `monitoring/snapshots/pages/unoosa-space-law-resolutions.change-20261201-062941.md`
+    - was `sha256:ae1e1c26d82d841e498609d25a1988b53ca2d25ea98c1e464c2adb6a83434947`
+    - now `sha256:e0a164fcee5d43613537148acbc290ce8a16a2d62141530c4eff37d15a7341af`
+    - diff: `monitoring/snapshots/pages/unoosa-space-law-resolutions.change-20270101-061948.md`
 - **UNOOSA national space law**
-    - was `sha256:030e5e9a8749555cba2dbf65c4f8bbbf8d89bc45dbd546b1d50212226fe6643b`
-    - now `sha256:917c5ac17f36e8f026c06396a1bb6cd70d1f7b613dff47dfbe79af9623b86d4d`
-    - diff: `monitoring/snapshots/pages/unoosa-national-space-law.change-20261201-062941.md`
+    - was `sha256:917c5ac17f36e8f026c06396a1bb6cd70d1f7b613dff47dfbe79af9623b86d4d`
+    - now `sha256:a69536c3abcddd42fa7a955ac32d7e9c355ca52f13d9680509c7c35ec712704b`
+    - diff: `monitoring/snapshots/pages/unoosa-national-space-law.change-20270101-061948.md`
 - **UNOOSA non-binding instruments compendium**
-    - was `sha256:ac484afeadeb1fed3512adc523f5ef46289bf257a71dfd5cc478296931a94cfc`
-    - now `sha256:c8ceabf789944dafd1c0eac94694bd4cd4718e406a0cea51fddbe0173fbe6915`
-    - diff: `monitoring/snapshots/pages/unoosa-non-binding-instruments-compendium.change-20261201-062941.md`
+    - was `sha256:c8ceabf789944dafd1c0eac94694bd4cd4718e406a0cea51fddbe0173fbe6915`
+    - now `sha256:afe06df03fb8f34979079fb8c1153e204c4a5392fb2b7ce00bcc8e03559c6d2c`
+    - diff: `monitoring/snapshots/pages/unoosa-non-binding-instruments-compendium.change-20270101-061948.md`
 
 ## 🟠 MANUAL — JS-rendered source, auto-monitor cannot see the law (1)
 - **ASTRO database**
